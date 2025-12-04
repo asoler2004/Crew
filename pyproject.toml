@@ -1,0 +1,27 @@
+[project]
+name = "StoryCREW"
+version = "0.1"
+dependencies =[
+    "crewai[google-genai]>=0.41.1",
+    "crewai-tools[mcp]",
+    "litserve",
+    "google-generativeai==0.8.5",
+    "mcp-server",
+    "requests",
+    "python-dotenv",
+    "psycopg2>=2.9.11",
+    "agentops>=0.4.21",
+    "mcp>=1.22.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+StoryCREW = "StoryCREW.render:main"

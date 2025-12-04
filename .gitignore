@@ -1,0 +1,13 @@
+.env
+.kiro/mcp.json
+agentops.log
+.kiro/settings/mcp.json
+.vscode/settings.json
+StoryCREW.egg-info/dependency_links.txt
+StoryCREW.egg-info/entry_points.txt
+StoryCREW.egg-info/PKG-INFO
+StoryCREW.egg-info/requires.txt
+StoryCREW.egg-info/SOURCES.txt
+StoryCREW.egg-info/top_level.txt
+node_modules/
+__pycache__/
